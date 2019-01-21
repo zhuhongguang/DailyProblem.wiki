@@ -1,6 +1,7 @@
 Welcome to the DailyProblem wiki!
 得到开始时间，结束时间，排除日期。判断排除日期是否在销售期间，相应增加天数。
-`				Date sonStartSaleTime = infoInsertDto.getStartSaleTime();
+``
+				Date sonStartSaleTime = infoInsertDto.getStartSaleTime();
 				Date sonEndSaleTime = DateTimeUtils.getSubDate(infoInsertDto.getStartSaleTime(), infoInsertDto.getCycleSellDays());
 				String[] exceptDays = infoInsertDto.getExceptDays().split(",");
 				Date[] exceptDaysDate = new Date[exceptDays.length];
@@ -19,4 +20,5 @@ Welcome to the DailyProblem wiki!
 						}
 					}
 
-				}`
+				}
+``
